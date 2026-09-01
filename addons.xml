@@ -1,5 +1,20 @@
 <?xml version='1.0' encoding='utf-8'?>
 <addons>
+    <addon id="repository.brwnj-plexmod" name="brwnj PlexMod Repo" version="1.0.0" provider-name="brwnj">
+        <requires>
+            <import addon="xbmc.addon" version="12.0.0" />
+        </requires>
+        <extension point="xbmc.addon.repository" name="brwnj PlexMod">
+            <info compressed="false">https://brwnj.github.io/plex-for-kodi/addons.xml</info>
+            <checksum>https://brwnj.github.io/plex-for-kodi/addons.xml.md5</checksum>
+            <datadir zip="true">https://brwnj.github.io/plex-for-kodi</datadir>
+        </extension>
+        <extension point="xbmc.addon.metadata">
+            <summary>brwnj fork of PlexMod for Kodi</summary>
+            <description>Unofficial Plex for Kodi with OSD fixes</description>
+            <platform>all</platform>
+        </extension>
+    </addon>
     <addon id="script.plexmod" name="Plex" version="1.14.1-beta1" provider-name="pannal">
         <requires>
             <import addon="xbmc.python" version="3.0.0" />

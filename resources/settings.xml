@@ -135,7 +135,7 @@
                         <popup>false</popup>
                     </control>
                 </setting>
-                <setting id="osd_bottom_opacity" type="integer" label="35050" help="35051">
+                <setting id="osd_bottom_opacity" type="integer" label="35051" help="35052">
                     <level>0</level>
                     <default>10</default>
                     <constraints>
